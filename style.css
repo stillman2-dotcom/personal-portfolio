@@ -8,7 +8,7 @@ body {
     margin: 0;
     padding: 16px;
     font-family: 'Lato', sans-serif;
-    background-color: #FFFFFF;
+   background: linear-gradient(135deg, #F2ECFF, #F9E3E9, #FBDDDD, #EDF7E9, #EAF5F8);
     color: #333344;
     line-height: 1.6;
 }
