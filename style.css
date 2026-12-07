@@ -122,3 +122,72 @@ form button {
     padding: 10px;
     width: fit-content;
 }
+#toggle-love {
+    display: block;
+    width: fit-content;
+    margin: 8px 0 12px auto;
+    padding: 6px 12px;
+    background-color: #FFFFFF;
+    color: #333344;
+    border: 1px solid #7B8B8A;
+    border-radius: 12px;
+    font-size: 12px;
+    cursor: pointer;
+}
+.contact-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: center;
+}
+
+.contact-info {
+    width: 100%;
+}
+
+#contact-form {
+    flex: 1;
+    min-width: 280px;
+}
+
+.contact-photo {
+    flex: 1;
+    min-width: 220px;
+}
+
+.contact-photo img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 20px;
+}
+#contact-form fieldset {
+    border: 1px solid #E8B8C8;
+    border-radius: 16px;
+    padding: 20px;
+      background-color: transparent;
+}
+
+#contact-form input,
+#contact-form select,
+#contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D9A5B8;
+    border-radius: 10px;
+    background-color: #000000;
+    color: #FFFFFF;
+    margin-bottom: 12px;
+}
+#contact-form button {
+    background-color: #E8A9C3;
+    color: #333344;
+    border: none;
+    border-radius: 20px;
+    padding: 12px 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.contact-section {
+    background-color: transparent;
+}
